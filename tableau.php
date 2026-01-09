@@ -26,6 +26,7 @@ $produits = [
         }
         th, tr, td{
             border: 1px solid;
+            font-size: medium;
         }
     </style>
 </head>
